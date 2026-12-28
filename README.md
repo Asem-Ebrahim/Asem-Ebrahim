@@ -1,34 +1,33 @@
-<img src="assets/header.svg" alt="Asem Ebrahim" width="100%">
+<img src="assets/header.svg" alt="AE logo, Asem Ebrahim" width="100%">
 
-I'm Asem. I build web products, desktop apps and bots, mostly in Node.js and Python.
+**Full-stack developer with a background in offensive security.** I build web platforms and mobile applications, manage the servers they run on, and bring an attacker's perspective to protecting them.
 
-## Ria Menu
+## Experience
 
-<a href="https://riamenu.com"><img src="assets/riamenu-qr.svg" alt="QR code that opens riamenu.com" width="150" align="right"></a>
+| Area | Contribution |
+| :-- | :-- |
+| **Web development** | Contributed to more than 30 websites, from interface to database |
+| **Mobile applications** | Contributed to 6 applications for iOS and Android |
+| **Infrastructure** | Deployed and operated my own servers |
+| **Cybersecurity** | Practical knowledge of attack techniques, applied to defending the systems I build |
+| **Automation** | Built Discord and Telegram bots, and desktop tools for Windows |
 
-A QR menu system for restaurants and cafés. Guests scan the code on their table, and the owner runs the menu from one panel.
+## Languages
 
-- Table ordering, a cashier screen, table booking and loyalty cards
-- Menus in Turkish, English and Arabic
-- A Node.js server written with no npm packages
+| Field | Languages |
+| :-- | :-- |
+| **Systems and low level** | C, C++, Rust, Assembly |
+| **Concurrent and networked systems** | Go, Elixir, Erlang |
+| **Web and automation** | JavaScript, Python, SQL, HTML, CSS |
+| **Scripting** | Lua |
 
-**[Visit riamenu.com](https://riamenu.com)** or scan the code.
+## Tools and platforms
 
-## Other things I've built
+Node.js, Express, Electron, SQLite, discord.js, discord.py, Telegram Bot API and Linux.
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **SALEX** | Runs a company's employees, tasks, finances and team chat | Node.js |
-| **SALEX Bot** | Gives Discord admins a control panel inside the server | Python, SQLite |
-| **Local Robot Assistant** | A desktop assistant that talks to an AI model on your own PC | Electron, Ollama |
-| **Nero Router Control** | A local dashboard that finds the devices on your network | Node.js, SQLite |
+## Security principles
 
-The code for these projects is private.
-
-<div dir="rtl">
-
-## بالعربي
-
-أنا عاصم، أبني مواقع وأنظمة وتطبيقات سطح مكتب وبوتات. أهم مشاريعي [ريا منيو](https://riamenu.com): منيو إلكتروني بالباركود للمطاعم والكافيهات، فيه طلب من الطاولة وشاشة كاشير وحجز طاولات وبطاقة ولاء.
-
-</div>
+- **Credentials:** passwords are hashed, and repeated failed sign-ins are locked out
+- **Access:** each account is limited to what its role requires
+- **Data:** sensitive information is encrypted at rest
+- **Secrets:** keys and tokens are kept out of source code
