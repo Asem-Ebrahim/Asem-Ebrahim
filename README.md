@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="AE logo, Asem Ebrahim" width="100%">
 
-**Full-stack developer with a background in offensive security.** I build web platforms and mobile applications, manage the servers they run on, and bring an attacker's perspective to protecting them.
+**Full-stack developer with a background in offensive security.** I build web platforms and mobile applications, manage the servers they run on, and bring an attacker's perspective to protecting them. I also specialize in AI prompt engineering and in animation for the web.
 
 ## Selected projects
 
@@ -31,6 +31,8 @@
 | **Mobile applications** | Contributed to 6 applications for iOS and Android |
 | **Infrastructure** | Deployed and operated my own servers |
 | **Cybersecurity** | Practical knowledge of attack techniques, applied to defending the systems I build |
+| **AI and prompt engineering** | Professional prompt writing: clear instructions, structured context and testing of the results |
+| **Animation** | Professional motion design for the web, from interface transitions to real-time 3D scenes and shaders |
 | **Automation** | Built Discord and Telegram bots, and desktop tools for Windows |
 
 ## Languages
@@ -44,7 +46,7 @@
 
 ## Tools and platforms
 
-Node.js, Express, Electron, SQLite, discord.js, discord.py, Telegram Bot API and Linux.
+Node.js, Express, Electron, Three.js, WebGL, SQLite, discord.js, discord.py, Telegram Bot API and Linux.
 
 ## Security principles
 
