@@ -2,6 +2,27 @@
 
 **Full-stack developer with a background in offensive security.** I build web platforms and mobile applications, manage the servers they run on, and bring an attacker's perspective to protecting them.
 
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://asem-ebrahim.github.io/ae-blackout/"><img src="assets/blackout.png" alt="A night city that represents a server system: dark and red after a database crash, and fully lit once the setup is fixed" width="100%"></a>
+<h3>AE Blackout</h3>
+<p>Simulates how a Docker Compose setup fails, names the lines that cause the outage, and tests the fix.</p>
+<p><b>Rust, WebAssembly, GLSL, TypeScript</b></p>
+<p><a href="https://asem-ebrahim.github.io/ae-blackout/">Open the site</a> · <a href="https://github.com/Asem-Ebrahim/ae-blackout">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://asem-ebrahim.github.io/ae-pulse/"><img src="assets/pulse.png" alt="A Linux server drawn as a living cell: green while healthy, and red where connections to the database fail" width="100%"></a>
+<h3>AE Pulse</h3>
+<p>Shows every connection of a Linux server live, observed from inside its kernel and drawn as a living cell.</p>
+<p><b>C (eBPF), Erlang, Assembly, GLSL, TypeScript</b></p>
+<p><a href="https://asem-ebrahim.github.io/ae-pulse/">Open the demo</a> · <a href="https://github.com/Asem-Ebrahim/ae-pulse">Source code</a></p>
+</td>
+</tr>
+</table>
+
 ## Experience
 
 | Area | Contribution |
